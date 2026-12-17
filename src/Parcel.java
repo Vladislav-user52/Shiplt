@@ -43,4 +43,10 @@ abstract class Parcel {
     }
 
 
+    @Override
+    public String toString() {
+        return "Parcel{" +
+                "description='" + description + '\'' +
+                '}';
+    }
 }

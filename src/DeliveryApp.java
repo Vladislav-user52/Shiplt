@@ -34,6 +34,7 @@ public class DeliveryApp {
                     break;
                 case 5:
                     printBox();
+                    break;
                 case 0:
                     running = false;
                     break;

@@ -24,7 +24,7 @@ public class ParcelBox <T extends Parcel> {
             parcelsInBox.add(parcel);
             boxWeight += parcel.getWeight();
         } else {
-            System.out.println("Эта посылка заполнена!");
+            System.out.println("Эта коробка заполнена!");
         }
     }
 
